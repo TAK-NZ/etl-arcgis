@@ -2,7 +2,7 @@
     "name": "coe-arcgis",
     "type": "module",
     "prviate": true,
-    "version": "7.35.2",
+    "version": "7.35.3",
     "description": "",
     "main": "task.ts",
     "scripts": {
@@ -16,20 +16,20 @@
         "node": ">= 24"
     },
     "devDependencies": {
-        "@types/aws-lambda": "^8.10.164",
+        "@types/aws-lambda": "^8.10.166",
         "@types/proj4": "^2.19.0",
         "@types/terraformer__arcgis": "^2.0.5",
-        "oxlint": "^1.94.0",
-        "oxlint-tsgolint": "^7.0.2007",
-        "typescript": "^7.0.2",
-        "tsx": "^4.23.13"
+        "oxlint": "^1.100.0",
+        "oxlint-tsgolint": "^7.1.2000",
+        "typescript": "^7.1.2",
+        "tsx": "^4.23.18"
     },
     "dependencies": {
         "@sinclair/typebox": "^0.34.52",
-        "@tak-ps/etl": "^11.4.0",
+        "@tak-ps/etl": "^11.6.0",
         "@terraformer/arcgis": "^2.2.2",
         "@types/arcgis-rest-api": "^10.4.8",
-        "esri-dump": "^6.6.0",
-        "proj4": "^2.23.0"
+        "esri-dump": "^6.8.0",
+        "proj4": "^2.23.1"
     }
 }

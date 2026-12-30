@@ -10,6 +10,9 @@
 
 ## Version History
 
+### v7.35.3 - 2026-12-30
+- :arrow_up: Update `@tak-ps/node-cot` from 14.61.2 to 14.69.0 (transitive dependency, resolved through `@tak-ps/etl` 11.6.0)
+- :arrow_up: Update `@tak-ps/etl` to `^11.6.0` and the other dependencies to their latest versions: `esri-dump` 6.8.0, `proj4` 2.23.1, `oxlint` 1.100.0, `oxlint-tsgolint` 7.1.2000, `typescript` 7.1.2, `tsx` 4.23.18, `@types/aws-lambda` 8.10.166
 ### v7.35.2
 - :arrow_up: Sync with upstream dfpc-coe/etl-arcgis v7.35.1: `@tak-ps/etl` 11.x (CloudTAK v14 requires ETL-Base v11 or higher; Output schemas are published as named schemas), TypeScript 7, OXLint instead of ESLint and the refactored `task.ts`
 - :arrow_up: Use `@tak-ps/etl` `^11.4.0` and update the other dependencies within their existing ranges, which clears the `npm audit --production` findings that the deploy workflow checks
